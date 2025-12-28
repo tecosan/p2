@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset {
+            border: 2px solid #000;
+            padding: 10px;
+            margin: 20px;
+            border-radius: 5px;
+            background-attachment: fixed;
+            background-color: azure;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: red;
+        }
+        button:hover {
+            background-color: darkred;
+        }
+        button:active {
+            background-color: rgb(250, 63, 63);
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <fieldset>
+        <legend>AI</legend>
+        <button id="b">Vidvoz</button>
+    </fieldset>
+
+    <script>
+        const bt=()=>{
+            window.location.href="https://aiapp-pt.vidnoz.com/video/index.html"
+        }
+        b.addEventListener("click",bt);
+    </script>
+</body>
+</html>
